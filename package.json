@@ -1,0 +1,29 @@
+{
+  "name": "git-guide-roman-urdu",
+  "version": "1.0.0",
+  "description": "Git and GitHub tutorial in Roman Urdu, from beginner to advanced: setup, branches, merge vs rebase, conflicts, reset/revert/restore, stash, tags, pull requests, .gitignore, commit messages, team workflows and a cheat sheet.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "git",
+    "github",
+    "git-tutorial",
+    "roman-urdu",
+    "urdu",
+    "git-cheatsheet",
+    "pakistan",
+    "beginners"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "(CC-BY-4.0 AND MIT)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/git-guide-roman-urdu.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
