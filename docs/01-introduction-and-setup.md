@@ -88,7 +88,7 @@ git config --global user.email "ahmed@example.com"
 
 ```bash
 cd office-project
-git config user.email "ahmed@company.com"
+git config user.email "ahmed@company.example.com"
 ```
 
 > 💡 **Tip:** GitHub par wahi email use karein jo aap ke GitHub account mein add hai, warna commits aap ki profile se link nahi honge. Agar email public nahi karna chahte to GitHub ki email settings mein ek `noreply` email milta hai, wo use kar sakte hain.

@@ -109,7 +109,7 @@ Ye tab tak dohrayein jab tak rebase mukammal na ho jaye.
 
 ## Poori file ka ek side chunna: --ours aur --theirs
 
-Kabhi poori file mein ek hi side chahiye hoti hai (jaise ek generated file). Line by line edit karne ke bajaye:
+Kabhi poori file mein ek hi side chahiye hoti hai (jaise build tool se bani hui file). Line by line edit karne ke bajaye:
 
 ```bash
 git restore --ours config/prices.php     # current branch (HEAD) wala version
