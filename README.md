@@ -4,12 +4,7 @@
 
 *A free, beginner-to-advanced Git and GitHub tutorial written in Roman Urdu (Urdu in Latin script) for developers in Pakistan and India. Commands stay in English; explanations are in Roman Urdu.*
 
-[![CI](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml)
-[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-[![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE)
-[![Chapters: 15](https://img.shields.io/badge/chapters-15-success.svg)](#table-of-contents)
-[![Language: Roman Urdu](https://img.shields.io/badge/language-Roman%20Urdu-0a7d3b.svg)](#table-of-contents)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![CI](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml) [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE) [![Chapters: 15](https://img.shields.io/badge/chapters-15-success.svg)](#table-of-contents) [![Language: Roman Urdu](https://img.shields.io/badge/language-Roman%20Urdu-0a7d3b.svg)](#table-of-contents) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ## Table of contents
 
