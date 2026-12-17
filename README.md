@@ -1,22 +1,21 @@
 # Git Guide in Roman Urdu: Git aur GitHub Asaan Zubaan Mein
 
+Git Guide in Roman Urdu is a free, open-source Git and GitHub tutorial for students and developers in Pakistan and India that teaches Git from the first commit to rebase, conflicts and team workflows, written in Roman Urdu (Urdu in Latin script) with every command in English. Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
+
 **Git aur GitHub seekhein, bilkul shuru se le kar advanced tak, simple Roman Urdu mein.** Har command English mein (jaise terminal mein likhte hain), aur samjhana aisi zubaan mein jaise Pakistani developers aapas mein baat karte hain.
 
-*A free, beginner-to-advanced Git and GitHub tutorial written in Roman Urdu (Urdu in Latin script) for developers in Pakistan and India. Commands stay in English; explanations are in Roman Urdu.*
+**Start reading:** [Chapter 1: Git Kya Hai aur Setup](docs/01-introduction-and-setup.md) · **Quick reference:** [Cheat Sheet](docs/15-cheat-sheet.md)
 
-[![CI](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml)
-[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-[![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE)
-[![Chapters: 15](https://img.shields.io/badge/chapters-15-success.svg)](#table-of-contents)
-[![Language: Roman Urdu](https://img.shields.io/badge/language-Roman%20Urdu-0a7d3b.svg)](#table-of-contents)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![CI](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/git-guide-roman-urdu/actions/workflows/ci.yml) [![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Scripts: MIT](https://img.shields.io/badge/scripts-MIT-blue.svg)](LICENSE-CODE) [![Chapters: 15](https://img.shields.io/badge/chapters-15-success.svg)](#table-of-contents) [![Language: Roman Urdu](https://img.shields.io/badge/language-Roman%20Urdu-0a7d3b.svg)](#table-of-contents) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ## Table of contents
 
 - [Ye guide kis ke liye hai?](#ye-guide-kis-ke-liye-hai)
+- [Features](#features)
 - [Chapters](#chapters)
 - [Is guide ko kaise parhein](#is-guide-ko-kaise-parhein)
 - [Sab se zaroori 10 commands](#sab-se-zaroori-10-commands)
+- [FAQ](#faq)
 - [Checks](#checks)
 - [Contributing](#contributing)
 - [License](#license)
@@ -29,6 +28,15 @@
 - **Team leads aur software houses** jo naye developers ko onboard karte waqt ek Roman Urdu reference dena chahte hain.
 
 Is guide mein Git ki naye aur purane dono commands hain: `git switch` aur `git restore` (Git 2.23+) ke saath `git checkout` bhi, kyunke purane tutorials aur Stack Overflow par aap ko wohi milegi.
+
+## Features
+
+- **15 chapters** from install and setup to merge vs rebase, merge conflicts, undoing changes, pull requests and team workflows.
+- **Roman Urdu explanations, English commands**: you type exactly what is written, and the explanation reads the way developers in Pakistan talk.
+- **Old and new commands side by side**: `git switch` and `git restore` (Git 2.23+) together with `git checkout`, because older tutorials still use it.
+- **Clear warnings** on every command that can lose work, such as `git reset --hard`, `git clean -f` and `git push --force`.
+- **One-page [Cheat Sheet](docs/15-cheat-sheet.md)** with all the important commands.
+- **Checked by a script**: every `git <command>` in the code blocks is compared with the real list of Git subcommands, and every link and anchor is verified.
 
 ## Chapters
 
@@ -73,6 +81,28 @@ git merge feature/login         # branch ko current branch mein milao
 git log --oneline               # history dekho
 git restore app.php             # file ki uncommitted changes discard (dhyan se!)
 ```
+
+## FAQ
+
+### Kya ye Git guide free hai?
+
+Haan. Poori guide free aur open source hai: text CC BY 4.0 ke tehat hai, is liye aap ise share aur adapt kar sakte hain, bas credit dein. Scripts MIT License ke tehat hain.
+
+### Git aur GitHub mein kya farq hai?
+
+Git ek software hai jo aap ke computer par chalta hai aur history, branches aur merge sambhalta hai, is ke liye internet zaroori nahi. GitHub ek website hai jo Git repositories online host karti hai, jahan team ke saath code share, pull requests aur code review hota hai. Tafseel [Chapter 1](docs/01-introduction-and-setup.md) mein hai.
+
+### Merge aur rebase mein se kab kya use karein?
+
+Dono ka farq aur "kab kya" [Chapter 4](docs/04-merge-vs-rebase.md) mein hai. Sunehri usool: jo commits shared branch (jaise `main` ya `develop`) par push ho chuki hain, un ko kabhi rebase na karein, kyunke rebase commit hashes badal deta hai.
+
+### Push ho chuki commit ko kaise undo karein?
+
+`git revert` use karein: ye nayi commit banata hai jo changes ulat deti hai aur history mehfooz rehti hai. `git reset` sirf un local commits ke liye theek hai jo abhi push nahi huin. Dekhein [Chapter 6](docs/06-undoing-changes.md).
+
+### Kya ye guide bilkul beginners ke liye hai?
+
+Haan. Chapter 1 se 3 tarteeb se parhein aur har command apne computer par chala kar dekhein. Basic aata hai to seedha merge vs rebase, undo aur aam ghaltiyon wale chapters parh sakte hain.
 
 ## Checks
 
