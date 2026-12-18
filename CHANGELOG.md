@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Chapter 14: the "Need to specify how to reconcile divergent branches" error that `git pull` shows in newer Git versions when local and remote commits have diverged and no pull strategy is configured, with the one-off fix and the permanent `pull.rebase` setting. Chapter 4 now mentions this error where it explains `git pull`.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added

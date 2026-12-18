@@ -10,6 +10,7 @@ Ye wo masail hain jo taqreeban har developer ke saath kabhi na kabhi hote hain. 
 - [Commit message ghalat hai ya file reh gayi](#commit-message-ghalat-hai-ya-file-reh-gayi)
 - [Ghalti se .env ya password commit ho gaya](#ghalti-se-env-ya-password-commit-ho-gaya)
 - [Push reject: "Updates were rejected"](#push-reject-updates-were-rejected)
+- [Pull par "Need to specify how to reconcile divergent branches"](#pull-par-need-to-specify-how-to-reconcile-divergent-branches)
 - [Kharab commit push ho gayi](#kharab-commit-push-ho-gayi)
 - [reset --hard kar diya ya branch delete ho gayi](#reset---hard-kar-diya-ya-branch-delete-ho-gayi)
 - [Detached HEAD mein kaam kar liya](#detached-head-mein-kaam-kar-liya)
@@ -101,6 +102,34 @@ git push
 ```
 
 Conflict aaye to [chapter 5](05-merge-conflicts.md) dekhein. Force push yahan hal **nahi** hai.
+
+## Pull par "Need to specify how to reconcile divergent branches"
+
+```text
+hint: You have divergent branches and need to specify how to reconcile them.
+hint: You can do so by running one of the following commands sometime before
+hint: your next pull:
+hint:
+hint:   git config pull.rebase false  # merge
+hint:   git config pull.rebase true   # rebase
+hint:   git config pull.ff only       # fast-forward only
+fatal: Need to specify how to reconcile divergent branches.
+```
+
+**Wajah:** aap ki local branch mein aisi commits hain jo remote par nahi, aur remote par aisi commits hain jo aap ke paas nahi. Git ke naye versions aisi surat mein khud merge ya rebase nahi chunte, jab tak aap ne pull ka tareeqa set na kiya ho. Is error se kuch nahi bigarta: aap ki commits aur files wese hi hain.
+
+**Hal:** is dafa ke liye tareeqa command mein bata dein, phir push karein:
+
+```bash
+git pull --rebase       # apni commits remote ki commits ke upar (saaf history)
+git push
+```
+
+Merge commit chahiye to `git pull --no-rebase` chalayein. Hamesha ke liye ek default set kar dein taa ke ye sawal dobara na aaye ([chapter 4](04-merge-vs-rebase.md#git-pull---rebase)):
+
+```bash
+git config --global pull.rebase true
+```
 
 ## Kharab commit push ho gayi
 
