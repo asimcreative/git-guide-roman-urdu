@@ -109,7 +109,7 @@ git push --force-with-lease
 
 ## git pull --rebase
 
-`git pull` asal mein do kaam karta hai: `git fetch` aur phir `git merge`. Agar aap aur aap ke teammate ne ek hi branch par kaam kiya hai, to har pull par ek faltu sa merge commit ban jata hai ("Merge branch 'main' of github.com:...").
+`git pull` asal mein do kaam karta hai: `git fetch` aur phir `git merge`. Agar aap aur aap ke teammate ne ek hi branch par kaam kiya hai, to har pull par ek faltu sa merge commit ban jata hai ("Merge branch 'main' of github.com:..."). Git ke naye versions mein, agar aap ne pull ka tareeqa set nahi kiya, to merge commit ki jagah ye error aata hai: "Need to specify how to reconcile divergent branches" ([chapter 14](14-common-mistakes.md#pull-par-need-to-specify-how-to-reconcile-divergent-branches)).
 
 Is se bachne ke liye pull ke saath rebase karein:
 
