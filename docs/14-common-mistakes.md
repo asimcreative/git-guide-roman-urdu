@@ -243,8 +243,10 @@ fatal: refusing to merge unrelated histories
 **Wajah:** aam tor par aap ne local project banaya aur GitHub par bhi README ke saath repository bana di. Dono ki history alag alag shuru hui. Agar aap ko yaqeen hai ke dono ko jorna sahi hai:
 
 ```bash
-git pull origin main --allow-unrelated-histories
+git pull --no-rebase origin main --allow-unrelated-histories
 ```
+
+`--no-rebase` zaroori hai: naye Git versions mein is ke baghair pull "Need to specify how to reconcile divergent branches" par ruk jata hai ([upar dekhein](#pull-par-need-to-specify-how-to-reconcile-divergent-branches)), kyunke dono taraf alag commits hain. Agar dono taraf ek hi naam ki file hai (jaise `README.md`) to conflict aa sakta hai, use [chapter 5](05-merge-conflicts.md) ki tarah hal karein. Us ke baad `git push -u origin main` chalayein.
 
 Aage ke liye: local project push karna ho to GitHub par **khaali** repository banayein.
 
