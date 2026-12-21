@@ -179,7 +179,7 @@ Detail: [Chapter 8](08-tags-and-releases.md)
 | `git ls-files` | Tracked files ki list |
 | `git shortlog -sn` | Har contributor ki commits ki ginti |
 | `git log --author="Naam"` | Ek shakhs ki commits |
-| `git bisect start` | Binary search se bug wali commit dhoondna shuru karein |
+| `git bisect start` | Binary search se bug wali commit dhoondna shuru karein ([tareeqa](14-common-mistakes.md#bug-kis-commit-se-aaya-git-bisect)) |
 | `git describe --tags` | Current commit sab se qareebi tag se kitna aage hai |
 
 ## Purani command, nayi command

@@ -55,7 +55,7 @@ Is guide mein Git ki naye aur purane dono commands hain: `git switch` aur `git r
 | 11 | [.gitignore](docs/11-gitignore.md) | Patterns, Laravel/Node examples, tracked file ignore karna, `check-ignore`, global gitignore |
 | 12 | [Commit Messages](docs/12-commit-messages.md) | Achhe vs bure messages, structure, Conventional Commits, breaking changes, atomic commits |
 | 13 | [Team Workflows](docs/13-team-workflows.md) | GitHub Flow, Git Flow, trunk-based, branch protection, chhoti team ka setup |
-| 14 | [Aam Ghaltiyan aur Hal](docs/14-common-mistakes.md) | Ghalat branch par commit, `.env` commit ho gaya, push reject, reflog se recovery, aam errors |
+| 14 | [Aam Ghaltiyan aur Hal](docs/14-common-mistakes.md) | Ghalat branch par commit, `.env` commit ho gaya, push reject, `git bisect` se bug dhoondna, reflog se recovery, aam errors |
 | 15 | [Cheat Sheet](docs/15-cheat-sheet.md) | Saari zaroori commands ek page par, purani vs nayi commands |
 
 ## Is guide ko kaise parhein

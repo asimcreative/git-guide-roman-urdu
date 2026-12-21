@@ -12,6 +12,7 @@ Ye wo masail hain jo taqreeban har developer ke saath kabhi na kabhi hote hain. 
 - [Push reject: "Updates were rejected"](#push-reject-updates-were-rejected)
 - [Pull par "Need to specify how to reconcile divergent branches"](#pull-par-need-to-specify-how-to-reconcile-divergent-branches)
 - [Kharab commit push ho gayi](#kharab-commit-push-ho-gayi)
+- [Bug kis commit se aaya? git bisect](#bug-kis-commit-se-aaya-git-bisect)
 - [reset --hard kar diya ya branch delete ho gayi](#reset---hard-kar-diya-ya-branch-delete-ho-gayi)
 - [Detached HEAD mein kaam kar liya](#detached-head-mein-kaam-kar-liya)
 - [Merge ya rebase ke beech phans gaye](#merge-ya-rebase-ke-beech-phans-gaye)
@@ -140,7 +141,49 @@ git revert a1b2c3d
 git push
 ```
 
-Revert ek nayi commit banata hai jo kharab commit ka asar khatam kar deti hai. Baad mein masla theek kar ke feature dobara la sakte hain.
+Revert ek nayi commit banata hai jo kharab commit ka asar khatam kar deti hai. Baad mein masla theek kar ke feature dobara la sakte hain. Agar pata hi nahi ke kharab commit kaun si hai, to agla hissa dekhein.
+
+## Bug kis commit se aaya? git bisect
+
+Pichle release mein sab theek tha, aaj bug hai, aur beech mein darjanon commits hain. Ek ek commit check karne ke bajaye `git bisect` har dafa beech wali commit par le jata hai, aur aap sirf batate hain ke wahan bug hai ya nahi. Har jawab par baaki commits aadhi reh jaati hain, is liye 100 commits mein bhi taqreeban 7 dafa check karna kaafi hota hai.
+
+```bash
+git status                 # pehle dekh lein ke koi uncommitted kaam to nahi
+git bisect start
+git bisect bad             # current commit mein bug hai
+git bisect good v1.0.0     # is tag (ya commit hash) par sab theek tha
+# Bisecting: 3 revisions left to test after this (roughly 2 steps)
+```
+
+Ab Git ne beech ki ek commit checkout kar di hai. App chala kar dekhein aur har dafa in mein se ek jawab dein:
+
+```bash
+git bisect good            # yahan bug nahi hai
+git bisect bad             # yahan bug hai
+git bisect skip            # ye commit check nahi ho sakti (maslan app chalti hi nahi)
+```
+
+Aakhir mein Git pehli kharab commit bata deta hai:
+
+```text
+63101fae1b85894d03b48a504c88228ca64a5d0d is the first bad commit
+```
+
+Us ki detail `git show <hash>` se dekhein, phir apni branch par wapas aa jayein. Ye na bhoolein, warna aap detached HEAD mein reh jayenge:
+
+```bash
+git bisect reset
+```
+
+**Automatic tareeqa:** agar koi command ya test hai jo bug hone par fail hota hai, to Git khud saari commits check kar leta hai. Command ka exit code `0` ho to commit "good" hai, `125` ho to skip, aur `1` se `127` tak koi aur number ho to "bad":
+
+```bash
+git bisect start HEAD v1.0.0      # pehle bad, phir good
+git bisect run php artisan test --filter=CheckoutTest
+git bisect reset
+```
+
+> 💡 **Tip:** Test bug ke baad likha hai to purani commits mein wo file maujood nahi hogi. Us surat mein test ya script ko repository se bahar rakhein aur wahan se chalayein, maslan `git bisect run sh ../check.sh`.
 
 ## reset --hard kar diya ya branch delete ho gayi
 
