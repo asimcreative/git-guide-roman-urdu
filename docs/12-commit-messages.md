@@ -106,7 +106,7 @@ Fayde:
 
 - Agar dark mode mein masla nikle to sirf us ki commit `git revert` ho sakti hai, login fix ko chhede baghair.
 - Review aur `git log` samajhna aasaan.
-- `git bisect` (bug wali commit dhoondne ka tool) theek se kaam karta hai.
+- [`git bisect`](14-common-mistakes.md#bug-kis-commit-se-aaya-git-bisect) (bug wali commit dhoondne ka tool) theek se kaam karta hai.
 
 Ek file mein do alag kaam kar diye? `git add -p` se hissa hissa stage kar ke alag commits banayein:
 

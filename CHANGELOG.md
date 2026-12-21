@@ -7,6 +7,7 @@ All notable changes to this project are documented in this file. The format foll
 ### Added
 
 - Chapter 14: the "Need to specify how to reconcile divergent branches" error that `git pull` shows in newer Git versions when local and remote commits have diverged and no pull strategy is configured, with the one-off fix and the permanent `pull.rebase` setting. Chapter 4 now mentions this error where it explains `git pull`.
+- Chapter 14: how to find the commit that introduced a bug with `git bisect`, step by step and automatically with `git bisect run`. Until now the guide only named the command. Chapter 12, the cheat sheet and the README point to it.
 
 ### Fixed
 
