@@ -8,6 +8,10 @@ All notable changes to this project are documented in this file. The format foll
 
 - Chapter 14: the "Need to specify how to reconcile divergent branches" error that `git pull` shows in newer Git versions when local and remote commits have diverged and no pull strategy is configured, with the one-off fix and the permanent `pull.rebase` setting. Chapter 4 now mentions this error where it explains `git pull`.
 
+### Fixed
+
+- Chapter 14: the fix for "refusing to merge unrelated histories" now uses `git pull --no-rebase origin main --allow-unrelated-histories`. Without `--no-rebase`, newer Git versions stop with "Need to specify how to reconcile divergent branches" and nothing is merged.
+
 ## [1.0.0] - 2026-12-16
 
 ### Added
